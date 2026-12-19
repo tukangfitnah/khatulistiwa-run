@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khatulistiwa Run — archipelago ring racing</title>
+<style>
+  html,body{margin:0;padding:0;background:#07121f;height:100%;overflow:hidden;
+    font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
+  #wrap{position:fixed;inset:0}
+  canvas{display:block;width:100%;height:100%}
+  #fallback{position:fixed;inset:0;display:none;place-items:center;color:#dceefc;
+    background:#07121f;text-align:center;padding:24px;line-height:1.5}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<div id="fallback"><div><h1>Khatulistiwa Run</h1>
+<p>This game needs a desktop browser with canvas support.<br>
+Controls: arrows / WASD fly, Shift/Ctrl throttle, C camera, Space brake.</p></div></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
